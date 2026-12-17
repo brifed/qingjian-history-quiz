@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1f2a25">
+  <meta name="description" content="青简 · 高中历史刷题：841 道高考真题与高三模拟题，按单元、试卷练习并标注出处，离线可用。">
+  <title>青简 · 高中历史刷题</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231f2a25'/%3E%3Ctext x='32' y='45' font-family='serif' font-size='38' fill='%23f3ecdd' text-anchor='middle'%3E史%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1v-9.5Z"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 20 4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10L4 20Z"/><path d="m13.5 7.5 3 3"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2V4Z"/><path d="M5 17a2 2 0 0 1 2-2h11"/><path d="M9 8h5"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-2.8 2.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2h-4V21a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1L4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9A1.7 1.7 0 0 0 3 14H2.8v-4H3a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9L4.2 7 7 4.2l.1.1A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.6v-.2h4V3a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1L19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.6 1h.2v4H21a1.7 1.7 0 0 0-1.6 1Z"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4V4Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c4 0 7-2.7 7-6.5 0-3-1.7-5-3.4-6.8C14.3 7.3 13 5.5 13 3c-3.2 2-4.3 4.5-4.2 6.6-1-.4-1.7-1.1-2.1-2.1C5.6 9.1 5 11.2 5 13.5 5 18.3 8 22 12 22Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12"/><path d="M18 6 6 18"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 6"/><path d="M20 4v7h-7"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="m6 7 1 14h10l1-14"/><path d="M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Z"/><path d="M8 5H4v2a4 4 0 0 0 4 4M16 5h4v2a4 4 0 0 1-4 4"/><path d="M12 13v4M8 21h8M9 21v-4h6v4"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-scroll" viewBox="0 0 24 24"><path d="M7 3h10a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
+  </svg>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-nav="home" aria-label="回到首页">
+        <span class="brand-seal">史</span>
+        <span class="brand-type">
+          <strong>青简</strong>
+          <small>高中历史刷题</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <button class="nav-item is-active" data-nav="home">
+          <svg><use href="#i-home"></use></svg><span>首页</span>
+        </button>
+        <button class="nav-item" data-nav="practice">
+          <svg><use href="#i-pen"></use></svg><span>刷题</span>
+        </button>
+        <button class="nav-item" data-nav="exams">
+          <svg><use href="#i-scroll"></use></svg><span>真题</span>
+        </button>
+        <button class="nav-item" data-nav="wrong">
+          <svg><use href="#i-book"></use></svg><span>错题本</span>
+          <span class="nav-badge" id="nav-wrong-badge" hidden>0</span>
+        </button>
+        <button class="nav-item" data-nav="stats">
+          <svg><use href="#i-chart"></use></svg><span>学情</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-goal">
+        <div class="sidebar-goal-head">
+          <span>今日目标</span>
+          <strong id="sidebar-goal-text">0 / 20</strong>
+        </div>
+        <div class="goal-track"><span id="sidebar-goal-fill"></span></div>
+        <p id="sidebar-goal-hint">再刷 20 道，保持手感。</p>
+      </div>
+
+      <div class="sidebar-foot">
+        <button class="text-btn" id="btn-settings">
+          <svg><use href="#i-settings"></use></svg><span>设置</span>
+        </button>
+        <p>收录 841 题 · 离线可用</p>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-menu" id="btn-mobile-menu" aria-label="打开菜单">
+            <svg><use href="#i-menu"></use></svg>
+          </button>
+          <div>
+            <p class="topbar-date" id="topbar-date">正在载入日期</p>
+            <h1 class="topbar-title" id="topbar-title">今日读史</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="streak-pill" id="streak-pill"><svg><use href="#i-flame"></use></svg><span>0 天连续</span></span>
+          <button class="avatar-btn" id="btn-avatar" aria-label="学习设置">史</button>
+        </div>
+      </header>
+
+      <main class="main-content" id="main-content">
+        <!-- ==================== 首页 ==================== -->
+        <section class="view is-active" id="view-home" data-view="home">
+          <div class="home-hero">
+            <div class="hero-copy">
+              <p class="eyebrow" id="home-greeting">晚上好</p>
+              <h2>以史为鉴，<br><em>可以知兴替。</em></h2>
+              <p class="hero-desc">按《中外历史纲要》主线练习，把零散的知识点连成一条时间线。</p>
+              <div class="hero-actions">
+                <button class="btn btn-primary" id="btn-daily">
+                  <svg><use href="#i-spark"></use></svg><span>今日一练 · 10 题</span>
+                </button>
+                <button class="btn btn-ghost-light" id="btn-random">
+                  <svg><use href="#i-refresh"></use></svg><span>随机 10 题</span>
+                </button>
+              </div>
+              <p class="hero-footnote" id="daily-status">每天一组，题目按日期固定，适合检测当天状态。</p>
+            </div>
+            <div class="hero-side">
+              <div class="hero-goal-ring" id="hero-goal-ring">
+                <div class="ring-inner">
+                  <strong id="hero-goal-count">0</strong>
+                  <span>/ 20 题</span>
+                </div>
+              </div>
+              <p class="hero-goal-label">今日进度</p>
+              <div class="quote-card">
+                <span class="quote-mark">“</span>
+                <p>灭人之国，必先去其史。</p>
+                <cite>—— 龚自珍</cite>
+              </div>
+            </div>
+            <div class="hero-dynasty" aria-hidden="true">夏 · 商 · 周 · 秦 · 汉 · 唐 · 宋 · 元 · 明 · 清</div>
+          </div>
+
+          <div class="stat-row" id="home-stats"></div>
+
+          <section class="content-section">
+            <div class="section-head">
+              <div>
+                <p class="kicker">练习模式</p>
+                <h2>按自己的节奏来</h2>
+              </div>
+              <p class="section-note">一次十题，胜过收藏十篇笔记。</p>
+            </div>
+            <div class="mode-grid">
+              <article class="mode-card mode-card-red">
+                <div class="mode-icon"><svg><use href="#i-book"></use></svg></div>
+                <div class="mode-copy">
+                  <h3>章节精练</h3>
+                  <p>按纲要单元逐个击破，打牢时间线。</p>
+                </div>
+                <button class="mode-link" data-action="scroll-units">选择单元 <svg><use href="#i-arrow-right"></use></svg></button>
+                <span class="mode-watermark">01</span>
+              </article>
+              <article class="mode-card">
+                <div class="mode-icon"><svg><use href="#i-target"></use></svg></div>
+                <div class="mode-copy">
+                  <h3>错题重练</h3>
+                  <p id="mode-wrong-desc">还没有错题，先去做一组。</p>
+                </div>
+                <button class="mode-link" data-action="practice-wrong">开始复习 <svg><use href="#i-arrow-right"></use></svg></button>
+                <span class="mode-watermark">02</span>
+              </article>
+              <article class="mode-card">
+                <div class="mode-icon"><svg><use href="#i-clock"></use></svg></div>
+                <div class="mode-copy">
+                  <h3>模拟考试</h3>
+                  <p>25 题限时 30 分钟，交卷后统一解析。</p>
+                </div>
+                <button class="mode-link" data-action="start-exam">进入考场 <svg><use href="#i-arrow-right"></use></svg></button>
+                <span class="mode-watermark">03</span>
+              </article>
+              <article class="mode-card">
+                <div class="mode-icon"><svg><use href="#i-bookmark"></use></svg></div>
+                <div class="mode-copy">
+                  <h3>我的收藏</h3>
+                  <p id="mode-fav-desc">把值得回看的题留在手边。</p>
+                </div>
+                <button class="mode-link" data-action="practice-fav">查看收藏 <svg><use href="#i-arrow-right"></use></svg></button>
+                <span class="mode-watermark">04</span>
+              </article>
+            </div>
+          </section>
+
+          <section class="content-section">
+            <div class="real-banner">
+              <div class="real-banner-main">
+                <p class="kicker">真题与模拟</p>
+                <h2>用真正的高考题检验自己</h2>
+                <p>已收录 <strong id="real-count">40</strong> 道高考真题与高三模拟题，每题标注年份、卷别、题号和出处链接。</p>
+                <div class="real-tags" id="real-tags"></div>
+              </div>
+              <div class="real-banner-actions">
+                <button class="btn btn-primary" data-nav="exams"><svg><use href="#i-scroll"></use></svg><span>浏览真题库</span></button>
+                <button class="text-link" data-action="start-real-mix">直接练 20 道真题 <svg><use href="#i-arrow-right"></use></svg></button>
+              </div>
+            </div>
+          </section>
+
+          <section class="content-section" id="units-section">
+            <div class="section-head">
+              <div>
+                <p class="kicker">章节地图</p>
+                <h2>按单元练习，一条历史长线</h2>
+              </div>
+              <div class="segmented" id="unit-filter" role="tablist" aria-label="筛选单元">
+                <button class="is-active" data-filter="all">全部</button>
+                <button data-filter="中国史">中国史</button>
+                <button data-filter="世界史">世界史</button>
+              </div>
+            </div>
+            <div class="unit-grid" id="unit-grid"></div>
+          </section>
+
+          <section class="content-section">
+            <div class="section-head">
+              <div>
+                <p class="kicker">练习痕迹</p>
+                <h2>最近练习</h2>
+              </div>
+              <button class="text-link" data-nav="stats">查看学情 <svg><use href="#i-arrow-right"></use></svg></button>
+            </div>
+            <div class="recent-list" id="recent-list"></div>
+          </section>
+
+          <footer class="page-footer">
+            <span>青简 · 高中历史刷题</span>
+            <span>数据仅保存在本机浏览器</span>
+          </footer>
+        </section>
+
+        <!-- ==================== 刷题 ==================== -->
+        <section class="view" id="view-practice" data-view="practice">
+          <div id="practice-root"></div>
+        </section>
+
+        <!-- ==================== 结果 ==================== -->
+        <section class="view" id="view-result" data-view="result">
+          <div id="result-root"></div>
+        </section>
+
+        <!-- ==================== 真题 ==================== -->
+        <section class="view" id="view-exams" data-view="exams">
+          <div id="exams-root"></div>
+        </section>
+
+        <!-- ==================== 错题本 / 收藏 ==================== -->
+        <section class="view" id="view-wrong" data-view="wrong">
+          <div class="page-heading">
+            <div>
+              <p class="eyebrow">复习巩固</p>
+              <h2>错题本</h2>
+              <p class="page-desc">答错的题会自动收进来。同一道题连续答对两次，就算真正掌握。</p>
+            </div>
+            <button class="btn btn-primary" id="btn-review-all">
+              <svg><use href="#i-refresh"></use></svg><span>重练全部</span>
+            </button>
+          </div>
+          <div class="library-tabs" id="library-tabs">
+            <button class="is-active" data-tab="wrong">错题 <span id="tab-wrong-count">0</span></button>
+            <button data-tab="fav">收藏 <span id="tab-fav-count">0</span></button>
+          </div>
+          <div class="filter-bar">
+            <label class="select-wrap">
+              <span>单元</span>
+              <select id="library-unit"><option value="all">全部单元</option></select>
+            </label>
+            <label class="select-wrap">
+              <span>排序</span>
+              <select id="library-sort">
+                <option value="recent">最近加入</option>
+                <option value="wrong">错误次数</option>
+                <option value="unit">按单元</option>
+              </select>
+            </label>
+            <p class="filter-count" id="library-count"></p>
+          </div>
+          <div id="library-list" class="library-list"></div>
+        </section>
+
+        <!-- ==================== 学情 ==================== -->
+        <section class="view" id="view-stats" data-view="stats">
+          <div class="page-heading">
+            <div>
+              <p class="eyebrow">学习反馈</p>
+              <h2>学情</h2>
+              <p class="page-desc">看清自己走了多远，也看清下一步该往哪里走。</p>
+            </div>
+            <div class="heading-actions">
+              <button class="btn btn-quiet" id="btn-stats-reset">
+                <svg><use href="#i-trash"></use></svg><span>清除记录</span>
+              </button>
+            </div>
+          </div>
+          <div id="stats-root"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="nav-scrim" id="nav-scrim" hidden></div>
+  <div class="drawer-scrim" id="drawer-scrim" hidden></div>
+  <aside class="answer-drawer" id="answer-drawer" aria-label="答题卡" hidden>
+    <div class="drawer-head">
+      <div>
+        <p class="eyebrow">答题卡</p>
+        <h3 id="drawer-title">本组题目</h3>
+      </div>
+      <button class="icon-btn" id="btn-drawer-close" aria-label="关闭答题卡"><svg><use href="#i-x"></use></svg></button>
+    </div>
+    <div class="drawer-legend">
+      <span><i class="dot answered"></i>已答</span>
+      <span><i class="dot current"></i>当前</span>
+      <span><i class="dot wrong"></i>答错</span>
+    </div>
+    <div class="drawer-grid" id="drawer-grid"></div>
+    <div class="drawer-foot">
+      <button class="btn btn-quiet btn-block" id="btn-drawer-submit" hidden>提前交卷</button>
+      <button class="btn btn-primary btn-block" id="btn-drawer-close-2">继续答题</button>
+    </div>
+  </aside>
+
+  <div class="modal-root" id="modal-root" hidden>
+    <div class="modal-scrim" data-close-modal></div>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow" id="modal-kicker">设置</p>
+          <h3 id="modal-title">学习设置</h3>
+        </div>
+        <button class="icon-btn" data-close-modal aria-label="关闭"><svg><use href="#i-x"></use></svg></button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-foot" id="modal-foot"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg><use href="#i-check"></use></svg>
+    <span id="toast-text">已保存</span>
+  </div>
+
+  <script src="js/exam-sets.js"></script>
+  <script src="js/questions-exam.js"></script>
+  <script src="js/base-additions.js"></script>
+  <script src="js/questions-generated.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

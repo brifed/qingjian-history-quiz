@@ -1877,6 +1877,7 @@ svg {
 
 .feedback-body p {
   margin: 0;
+  white-space: pre-line;
 }
 
 .feedback-body strong {
@@ -2322,6 +2323,7 @@ svg {
   line-height: 1.7;
   color: var(--muted);
   border-top: 1px dashed #e7ddcd;
+  white-space: pre-line;
 }
 
 .review-source {
@@ -2533,6 +2535,7 @@ svg {
 
 .lib-explain p {
   margin: 8px 0 0;
+  white-space: pre-line;
 }
 
 .lib-explain strong {

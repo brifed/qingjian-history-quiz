@@ -60,18 +60,6 @@
     {
       id: 'wd-06', module: '世界史', book: '纲要下', name: '当代世界',
       subtitle: '当代发展与全球问题', period: '1991年至今'
-    },
-    {
-      id: 'gk-new', module: '真题', book: '2020—2026', name: '新高考真题',
-      subtitle: '各省新高考历史选择题', period: '2020—2026年'
-    },
-    {
-      id: 'sd-old', module: '真题', book: '2007—2015', name: '山东旧高考',
-      subtitle: '山东文综历史自主命题选择题', period: '2007—2015年'
-    },
-    {
-      id: 'sd-mock', module: '真题', book: '2025—2026', name: '山东模拟',
-      subtitle: '山东高三模拟历史选择题', period: '2025—2026年'
     }
   ];
 
